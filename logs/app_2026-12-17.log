@@ -1,0 +1,5 @@
+[2026-12-17 07:53:09] [INFO] Aplikasi dimulai
+[2026-12-17 07:53:09] [INFO] Pengguna arya berhasil login
+[2026-12-17 07:53:09] [WARNING] Percobaan login gagal 2 kali untuk pengguna tamu
+[2026-12-17 07:53:09] [ERROR] Koneksi ke database gagal, mencoba ulang
+[2026-12-17 07:53:09] [INFO] Koneksi ke database berhasil dipulihkan

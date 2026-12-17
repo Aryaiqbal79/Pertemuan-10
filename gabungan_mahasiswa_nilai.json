@@ -1,0 +1,86 @@
+[
+  {
+    "nim": "20241320018",
+    "nama": "Arya Adi Muhammad Iqbal",
+    "prodi": "Sistem Informasi",
+    "semester": 5,
+    "nilai": [
+      {
+        "mata_kuliah": "Pemrograman Python",
+        "nilai": 92.0
+      },
+      {
+        "mata_kuliah": "Basis Data",
+        "nilai": 88.0
+      },
+      {
+        "mata_kuliah": "Sistem Operasi",
+        "nilai": 85.0
+      }
+    ],
+    "rata_rata_nilai": 88.33
+  },
+  {
+    "nim": "20241320021",
+    "nama": "Budi Santoso",
+    "prodi": "Sistem Informasi",
+    "semester": 5,
+    "nilai": [
+      {
+        "mata_kuliah": "Pemrograman Python",
+        "nilai": 78.0
+      },
+      {
+        "mata_kuliah": "Basis Data",
+        "nilai": 82.0
+      }
+    ],
+    "rata_rata_nilai": 80.0
+  },
+  {
+    "nim": "20241320025",
+    "nama": "Citra Lestari",
+    "prodi": "Sistem Informasi",
+    "semester": 5,
+    "nilai": [
+      {
+        "mata_kuliah": "Pemrograman Python",
+        "nilai": 95.0
+      },
+      {
+        "mata_kuliah": "Basis Data",
+        "nilai": 90.0
+      },
+      {
+        "mata_kuliah": "Sistem Operasi",
+        "nilai": 93.0
+      }
+    ],
+    "rata_rata_nilai": 92.67
+  },
+  {
+    "nim": "20241320030",
+    "nama": "Dewi Anggraini",
+    "prodi": "Sistem Informasi",
+    "semester": 3,
+    "nilai": [
+      {
+        "mata_kuliah": "Pemrograman Python",
+        "nilai": 70.0
+      },
+      {
+        "mata_kuliah": "Basis Data",
+        "nilai": 75.0
+      }
+    ],
+    "rata_rata_nilai": 72.5
+  },
+  {
+    "nim": "20241320035",
+    "nama": "Eko Prasetyo",
+    "prodi": "Sistem Informasi",
+    "semester": 3,
+    "nilai": [],
+    "rata_rata_nilai": null
+  }
+]

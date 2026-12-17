@@ -1,0 +1,17 @@
+[
+  {
+    "kode": "P001",
+    "nama": "Kopi Arabika 200 gram",
+    "harga": "45000"
+  },
+  {
+    "kode": "P002",
+    "nama": "Teh Melati 100 gram",
+    "harga": "28000"
+  },
+  {
+    "kode": "P003",
+    "nama": "Gula Aren 500 gram",
+    "harga": "32000"
+  }
+]

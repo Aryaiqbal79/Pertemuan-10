@@ -1,0 +1,62 @@
+[
+  {
+    "NIP": "K001",
+    "Nama": "Andi Pratama",
+    "Jabatan": "Manager",
+    "Gaji": "15000000"
+  },
+  {
+    "NIP": "K002",
+    "Nama": "Sari Wulandari",
+    "Jabatan": "Manager",
+    "Gaji": "13500000"
+  },
+  {
+    "NIP": "K003",
+    "Nama": "Budi Santoso",
+    "Jabatan": "Supervisor",
+    "Gaji": "9500000"
+  },
+  {
+    "NIP": "K004",
+    "Nama": "Rina Amelia",
+    "Jabatan": "Supervisor",
+    "Gaji": "9000000"
+  },
+  {
+    "NIP": "K005",
+    "Nama": "Joko Susilo",
+    "Jabatan": "Supervisor",
+    "Gaji": "8500000"
+  },
+  {
+    "NIP": "K006",
+    "Nama": "Dewi Lestari",
+    "Jabatan": "Staff Administrasi",
+    "Gaji": "5500000"
+  },
+  {
+    "NIP": "K007",
+    "Nama": "Agus Hidayat",
+    "Jabatan": "Staff Administrasi",
+    "Gaji": "6000000"
+  },
+  {
+    "NIP": "K008",
+    "Nama": "Maya Putri",
+    "Jabatan": "Staff Administrasi",
+    "Gaji": "5000000"
+  },
+  {
+    "NIP": "K009",
+    "Nama": "Rudi Hartono",
+    "Jabatan": "Teknisi",
+    "Gaji": "7000000"
+  },
+  {
+    "NIP": "K010",
+    "Nama": "Nina Kurnia",
+    "Jabatan": "Teknisi",
+    "Gaji": "6500000"
+  }
+]

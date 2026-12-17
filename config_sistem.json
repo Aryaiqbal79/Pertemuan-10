@@ -1,0 +1,8 @@
+{
+  "nama_sistem": "Sistem Informasi UKRI",
+  "versi": "1.0.0",
+  "pajak_rate": 0.12,
+  "batas_percobaan_login": 3,
+  "mode_debug": false,
+  "bahasa": "id"
+}
